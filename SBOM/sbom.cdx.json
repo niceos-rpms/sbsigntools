@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://git.kernel.org/pub/scm/linux/kernel/git/jejb/sbsigntools.git"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "sbsigntools",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "sbsigntools"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.9.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "ed298d2bf156d87c60e9fbbde404cff4b533e659318bd93fe5fea93a5df69849"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "591e4ff3054b63dda6cb53235591dc4d0d946ad9700c4db95eabf6c165898889"
+        }
+      ],
+      "purl": "pkg:rpm/sbsigntools@0.9.5-1",
+      "type": "library",
+      "version": "0.9.5-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5d9322aa1b815ad98e2628ef66c9e7e94bb20cfd00d2a9079484c92c611bd80e"
+        }
+      ],
+      "name": "sbsigntools-0.9.5.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "sbsigntools-0.9.5.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "sbsigntools-0.9.5.tar.xz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5bcd7765600f54fc4f0b9d8be2a7232a749a9000d52e0292f5071217c3d04e7d"
+        }
+      ],
+      "name": "sbsigntools-no-git.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/sbsigntools/sbsigntools-no-git.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "sbsigntools-no-git.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://git.kernel.org/pub/scm/linux/kernel/git/jejb/sbsigntools.git"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "sbsigntools",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "sbsigntools"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.9.5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "ed298d2bf156d87c60e9fbbde404cff4b533e659318bd93fe5fea93a5df69849"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "591e4ff3054b63dda6cb53235591dc4d0d946ad9700c4db95eabf6c165898889"
+        }
+      ],
+      "purl": "pkg:rpm/sbsigntools@0.9.5-1",
+      "type": "library",
+      "version": "0.9.5-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

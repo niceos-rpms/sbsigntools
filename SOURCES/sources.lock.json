@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 1,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "sbsigntools-0.9.5.tar.xz",
+      "gost12": "071f1501c1b1774fc1923ef1f184cdbce4f4dd78148cf209d97e428b0d3ee080",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "sbsigntools-0.9.5.tar.xz",
+      "remote_url": null,
+      "sha256": "5d9322aa1b815ad98e2628ef66c9e7e94bb20cfd00d2a9079484c92c611bd80e",
+      "size": 112540,
+      "token": "sbsigntools-0.9.5.tar.xz",
+      "wanted": "sbsigntools-0.9.5.tar.xz"
+    },
+    {
+      "dst_name": "sbsigntools-no-git.patch",
+      "gost12": "526ff02517f043ac69f41d0db05b890c153742e5a4f69a9db0c9fd5c15074e4b",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "sbsigntools-no-git.patch",
+      "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/sbsigntools/sbsigntools-no-git.patch",
+      "sha256": "5bcd7765600f54fc4f0b9d8be2a7232a749a9000d52e0292f5071217c3d04e7d",
+      "size": 863,
+      "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/sbsigntools/sbsigntools-no-git.patch",
+      "wanted": "sbsigntools-no-git.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "sbsigntools",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.9.5-1",
+    "name": "sbsigntools",
+    "release": "1",
+    "version": "0.9.5"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "sbsigntools.spec",
+    "gost12": "30d3a657a22ebbad10be47d6e8cce5170154ae432156773349cbd0578d5ed58c",
+    "preprocessed_sha256": "8505bfadaedcfabe07d2d335cf260d1311442608e288ba4857c16c5adf84f3cc",
+    "sha256": "ed298d2bf156d87c60e9fbbde404cff4b533e659318bd93fe5fea93a5df69849"
+  }
+}
